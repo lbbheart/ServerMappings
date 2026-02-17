@@ -1,0 +1,47 @@
+{
+    "id": "66.118.244.11:25620",
+    "name": "luli",
+    "description": "si",
+    "addresses": [
+        "lunar.gg",
+        "lunargg.dev",
+        "mcteams.com"
+    ],
+    "primaryAddress": "lunar.gg",
+    "minecraftVersions": [
+        "1.21.11",
+        "1.21.11*"
+    ],
+    "primaryMinecraftVersion": "1.8.9",
+    "primaryColor": "#44a1e3",
+    "secondaryColor": "#a854de",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "NA",
+    "regions": [
+        "NA",
+        "EU",
+        "OC",
+        "AS",
+        "SA"
+    ],
+    "gameTypes": [
+        "PvP"
+    ],
+    "website": "https://www.lunar.gg",
+    "store": "https://store.lunar.gg",
+    "compliance": {
+        "privacyPolicy": "https://www.lunar.gg/privacy",
+        "termsOfService": "https://www.lunar.gg/terms",
+        "rules": "https://www.lunar.gg/rules"
+    },
+    "presentationVideo": "7EV4cPuJvXE",
+    "socials": {
+        "twitter": "LunarNetwork",
+        "telegram": "lunarnetwork",
+        "discord": "https://www.lunar.gg/discord"
+    },
+    "crossplay": false
+}
